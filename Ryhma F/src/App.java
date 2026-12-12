@@ -4,6 +4,8 @@ public class App {
         System.out.println("Elmon teksti");
         
         System.out.println("Akun osio");
+
+        System.out.println("Valtterin teksti");
         
      }   
 }
